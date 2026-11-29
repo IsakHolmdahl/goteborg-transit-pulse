@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T09:47:47.462Z",
+  "generatedAt": "2026-11-29T08:00:52.754Z",
   "mostPunctualLine": {
     "line": "1",
-    "samples": 87,
-    "onTime": 81,
-    "totalDelayMin": 55,
-    "onTimePct": 93.1,
-    "avgDelayMin": 0.63
+    "samples": 85,
+    "onTime": 78,
+    "totalDelayMin": 60,
+    "onTimePct": 91.8,
+    "avgDelayMin": 0.71
   },
   "longestSingleDelay": {
     "delayMin": 75,
@@ -17,7 +17,7 @@
   },
   "busiestStop": {
     "name": "Brunnsparken, Göteborg",
-    "count": 14
+    "count": 20
   },
-  "cancelledToday": 0
+  "cancelledToday": 1
 }
