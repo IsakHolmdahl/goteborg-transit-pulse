@@ -1,13 +1,6 @@
 {
-  "generatedAt": "2026-12-05T10:12:51.549Z",
-  "mostPunctualLine": {
-    "line": "6",
-    "samples": 54,
-    "onTime": 35,
-    "totalDelayMin": 125,
-    "onTimePct": 64.8,
-    "avgDelayMin": 2.31
-  },
+  "generatedAt": "2026-12-06T08:18:35.932Z",
+  "mostPunctualLine": null,
   "longestSingleDelay": {
     "delayMin": 75,
     "line": "X3",
@@ -15,6 +8,9 @@
     "stop": "Centralstationen, Göteborg",
     "ts": "2026-05-17T17:19:00.0000000+02:00"
   },
-  "busiestStop": null,
+  "busiestStop": {
+    "name": "Brunnsparken, Göteborg",
+    "count": 20
+  },
   "cancelledToday": 0
 }
