@@ -1,24 +1,8 @@
 {
-  "generatedAt": "2026-12-11T17:39:23.057Z",
+  "generatedAt": "2026-12-12T15:07:54.869Z",
   "windowDays": 7,
   "threshold": 2,
   "lines": [
-    {
-      "line": "10",
-      "samples": 7,
-      "onTime": 7,
-      "totalDelayMin": 1,
-      "onTimePct": 100,
-      "avgDelayMin": 0.14
-    },
-    {
-      "line": "X6",
-      "samples": 6,
-      "onTime": 6,
-      "totalDelayMin": 5,
-      "onTimePct": 100,
-      "avgDelayMin": 0.83
-    },
     {
       "line": "9",
       "samples": 14,
@@ -37,19 +21,27 @@
     },
     {
       "line": "61",
-      "samples": 25,
-      "onTime": 24,
+      "samples": 26,
+      "onTime": 25,
       "totalDelayMin": 8,
-      "onTimePct": 96,
-      "avgDelayMin": 0.32
+      "onTimePct": 96.2,
+      "avgDelayMin": 0.31
     },
     {
       "line": "1",
-      "samples": 29,
-      "onTime": 27,
-      "totalDelayMin": 17,
-      "onTimePct": 93.1,
-      "avgDelayMin": 0.59
+      "samples": 38,
+      "onTime": 36,
+      "totalDelayMin": 16,
+      "onTimePct": 94.7,
+      "avgDelayMin": 0.42
+    },
+    {
+      "line": "5",
+      "samples": 16,
+      "onTime": 15,
+      "totalDelayMin": 11,
+      "onTimePct": 93.8,
+      "avgDelayMin": 0.69
     },
     {
       "line": "18",
@@ -60,20 +52,28 @@
       "avgDelayMin": 0.63
     },
     {
-      "line": "5",
-      "samples": 12,
-      "onTime": 11,
-      "totalDelayMin": 11,
-      "onTimePct": 91.7,
-      "avgDelayMin": 0.92
-    },
-    {
       "line": "X4",
       "samples": 12,
       "onTime": 11,
       "totalDelayMin": 17,
       "onTimePct": 91.7,
       "avgDelayMin": 1.42
+    },
+    {
+      "line": "10",
+      "samples": 10,
+      "onTime": 9,
+      "totalDelayMin": 6,
+      "onTimePct": 90,
+      "avgDelayMin": 0.6
+    },
+    {
+      "line": "X6",
+      "samples": 7,
+      "onTime": 6,
+      "totalDelayMin": 13,
+      "onTimePct": 85.7,
+      "avgDelayMin": 1.86
     },
     {
       "line": "63",
@@ -101,27 +101,27 @@
     },
     {
       "line": "3",
-      "samples": 21,
-      "onTime": 16,
-      "totalDelayMin": 31,
-      "onTimePct": 76.2,
-      "avgDelayMin": 1.48
-    },
-    {
-      "line": "11",
-      "samples": 21,
-      "onTime": 16,
-      "totalDelayMin": 35,
-      "onTimePct": 76.2,
-      "avgDelayMin": 1.67
+      "samples": 28,
+      "onTime": 23,
+      "totalDelayMin": 37,
+      "onTimePct": 82.1,
+      "avgDelayMin": 1.32
     },
     {
       "line": "4",
-      "samples": 16,
-      "onTime": 11,
-      "totalDelayMin": 24,
-      "onTimePct": 68.8,
-      "avgDelayMin": 1.5
+      "samples": 23,
+      "onTime": 18,
+      "totalDelayMin": 27,
+      "onTimePct": 78.3,
+      "avgDelayMin": 1.17
+    },
+    {
+      "line": "11",
+      "samples": 30,
+      "onTime": 23,
+      "totalDelayMin": 48,
+      "onTimePct": 76.7,
+      "avgDelayMin": 1.6
     },
     {
       "line": "7",
@@ -140,6 +140,14 @@
       "avgDelayMin": 1.5
     },
     {
+      "line": "FLYG",
+      "samples": 9,
+      "onTime": 6,
+      "totalDelayMin": 13,
+      "onTimePct": 66.7,
+      "avgDelayMin": 1.44
+    },
+    {
       "line": "X2",
       "samples": 14,
       "onTime": 9,
@@ -156,14 +164,6 @@
       "avgDelayMin": 2.2
     },
     {
-      "line": "FLYG",
-      "samples": 7,
-      "onTime": 4,
-      "totalDelayMin": 13,
-      "onTimePct": 57.1,
-      "avgDelayMin": 1.86
-    },
-    {
       "line": "25",
       "samples": 9,
       "onTime": 5,
@@ -173,11 +173,11 @@
     },
     {
       "line": "6",
-      "samples": 28,
+      "samples": 30,
       "onTime": 15,
-      "totalDelayMin": 71,
-      "onTimePct": 53.6,
-      "avgDelayMin": 2.54
+      "totalDelayMin": 95,
+      "onTimePct": 50,
+      "avgDelayMin": 3.17
     }
   ]
 }
