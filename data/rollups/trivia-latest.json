@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-13T15:32:38.312Z",
-  "mostPunctualLine": null,
+  "generatedAt": "2026-12-14T14:57:54.721Z",
+  "mostPunctualLine": {
+    "line": "6",
+    "samples": 50,
+    "onTime": 28,
+    "totalDelayMin": 128,
+    "onTimePct": 56,
+    "avgDelayMin": 2.56
+  },
   "longestSingleDelay": {
     "delayMin": 75,
     "line": "X3",
