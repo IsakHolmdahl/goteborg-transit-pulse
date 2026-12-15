@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-14T10:10:11.876Z",
+  "ts": "2026-12-15T07:36:15.291Z",
   "stops": {
     "brunnsparken": {
       "key": "brunnsparken",
@@ -7,243 +7,243 @@
       "gid": "9021014001760000",
       "departures": [
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI4N3w0fDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcxNnwyfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "5",
+          "lineName": "Spårvagn 5",
+          "transportMode": "tram",
+          "direction": "Östra Sjukhuset",
+          "platform": "A1",
+          "plannedTime": "2026-12-15T08:30:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "delayMin": 6,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzY4NXw1fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
           "line": "6",
           "lineName": "Spårvagn 6",
           "transportMode": "tram",
           "direction": "Länsmansgården",
           "platform": "B2",
-          "plannedTime": "2026-12-14T11:07:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:10:00.0000000+01:00",
-          "delayMin": 3,
+          "plannedTime": "2026-12-15T08:31:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "delayMin": 5,
           "cancelled": false
         },
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI1MXwxNHw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "9",
-          "lineName": "Spårvagn 9",
-          "transportMode": "tram",
-          "direction": "Kungssten",
-          "platform": "B1",
-          "plannedTime": "2026-12-14T11:08:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:11:00.0000000+01:00",
-          "delayMin": 3,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNzI4OXw2fDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "25",
-          "lineName": "Buss 25",
-          "transportMode": "bus",
-          "direction": "Balltorp via Stenpiren",
-          "platform": "A3",
-          "plannedTime": "2026-12-14T11:11:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:11:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw0ODM1OXwxNHw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "11",
-          "lineName": "Spårvagn 11",
-          "transportMode": "tram",
-          "direction": "Saltholmen",
-          "platform": "B1",
-          "plannedTime": "2026-12-14T11:10:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:11:00.0000000+01:00",
-          "delayMin": 1,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwyNjM0MHw0fDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "25",
-          "lineName": "Buss 25",
-          "transportMode": "bus",
-          "direction": "Länsmansgården",
-          "platform": "A2",
-          "plannedTime": "2026-12-14T11:11:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:11:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI3NHwxM3w4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "10",
-          "lineName": "Spårvagn 10",
-          "transportMode": "tram",
-          "direction": "Guldheden",
-          "platform": "A1",
-          "plannedTime": "2026-12-14T11:12:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:12:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwyODgyOXw3fDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "X5",
-          "lineName": "Buss X5",
-          "transportMode": "bus",
-          "direction": "Vallhamra, Påstigning fram",
-          "platform": "E1",
-          "plannedTime": "2026-12-14T11:11:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:12:00.0000000+01:00",
-          "delayMin": 1,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI2NXwxM3w4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "3",
-          "lineName": "Spårvagn 3",
-          "transportMode": "tram",
-          "direction": "Marklandsgatan",
-          "platform": "B1",
-          "plannedTime": "2026-12-14T11:11:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:12:00.0000000+01:00",
-          "delayMin": 1,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw4NTk5fDE1fDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "60",
-          "lineName": "Buss 60",
-          "transportMode": "bus",
-          "direction": "Fredriksdal, Påstigning fram",
-          "platform": "B1",
-          "plannedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDIzNnwxNXw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "5",
-          "lineName": "Spårvagn 5",
-          "transportMode": "tram",
-          "direction": "Länsmansgården",
-          "platform": "A2",
-          "plannedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI2MnwxMnw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "7",
-          "lineName": "Spårvagn 7",
-          "transportMode": "tram",
-          "direction": "Bergsjön",
-          "platform": "C2",
-          "plannedTime": "2026-12-14T11:10:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "delayMin": 3,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI2OHwxMnw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "5",
-          "lineName": "Spårvagn 5",
-          "transportMode": "tram",
-          "direction": "Östra Sjukhuset",
-          "platform": "A1",
-          "plannedTime": "2026-12-14T11:09:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "delayMin": 4,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI2N3wxMnw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "1",
-          "lineName": "Spårvagn 1",
-          "transportMode": "tram",
-          "direction": "Östra Sjukhuset",
-          "platform": "B2",
-          "plannedTime": "2026-12-14T11:12:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:14:00.0000000+01:00",
-          "delayMin": 2,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw0Njc2N3wzfDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "18",
-          "lineName": "Buss 18",
-          "transportMode": "bus",
-          "direction": "Backa",
-          "platform": "A4",
-          "plannedTime": "2026-12-14T11:14:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:14:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw4NjAwfDE0fDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw4NTc3fDE0fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
           "line": "60",
           "lineName": "Buss 60",
           "transportMode": "bus",
           "direction": "Redbergsplatsen, Påstigning fram",
           "platform": "C2",
-          "plannedTime": "2026-12-14T11:14:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:14:00.0000000+01:00",
+          "plannedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:36:00.0000000+01:00",
           "delayMin": 0,
           "cancelled": false
         },
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI5M3wwfDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "9",
-          "lineName": "Spårvagn 9",
-          "transportMode": "tram",
-          "direction": "Angered",
-          "platform": "C2",
-          "plannedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:14:00.0000000+01:00",
-          "delayMin": 1,
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwyNTc1NnwwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "25",
+          "lineName": "Buss 25",
+          "transportMode": "bus",
+          "direction": "Linnéplatsen",
+          "platform": "A3",
+          "plannedTime": "2026-12-15T08:33:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "delayMin": 3,
           "cancelled": false
         },
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI1OXwxNHw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw4NTc2fDE0fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "60",
+          "lineName": "Buss 60",
+          "transportMode": "bus",
+          "direction": "Fredriksdal, Påstigning fram",
+          "platform": "B1",
+          "plannedTime": "2026-12-15T08:34:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "delayMin": 2,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0NzYzNXwxMHw4MHwxNTEyMjAyNiIsIkkiOjB9XX0",
+          "line": "11",
+          "lineName": "Spårvagn 11",
+          "transportMode": "tram",
+          "direction": "Saltholmen",
+          "platform": "B1",
+          "plannedTime": "2026-12-15T08:34:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:37:00.0000000+01:00",
+          "delayMin": 3,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0NzY0OHw4fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "4",
+          "lineName": "Spårvagn 4",
+          "transportMode": "tram",
+          "direction": "Mölndal",
+          "platform": "C1",
+          "plannedTime": "2026-12-15T08:37:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:37:00.0000000+01:00",
+          "delayMin": 0,
+          "cancelled": true
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzY4OXw5fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
           "line": "1",
           "lineName": "Spårvagn 1",
           "transportMode": "tram",
           "direction": "Tynnered",
           "platform": "C1",
-          "plannedTime": "2026-12-14T11:15:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:15:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI3OHwxMHw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "3",
-          "lineName": "Spårvagn 3",
-          "transportMode": "tram",
-          "direction": "Kålltorp",
-          "platform": "B2",
-          "plannedTime": "2026-12-14T11:09:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:15:00.0000000+01:00",
+          "plannedTime": "2026-12-15T08:31:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:37:00.0000000+01:00",
           "delayMin": 6,
           "cancelled": false
         },
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI4NnwxMHw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcxOHwyfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
           "line": "2",
           "lineName": "Spårvagn 2",
           "transportMode": "tram",
           "direction": "Högsbotorp",
           "platform": "C1",
-          "plannedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:15:00.0000000+01:00",
+          "plannedTime": "2026-12-15T08:34:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:37:00.0000000+01:00",
+          "delayMin": 3,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcwMHwyfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "9",
+          "lineName": "Spårvagn 9",
+          "transportMode": "tram",
+          "direction": "Angered",
+          "platform": "C2",
+          "plannedTime": "2026-12-15T07:46:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "delayMin": 52,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcxOXwyfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "6",
+          "lineName": "Spårvagn 6",
+          "transportMode": "tram",
+          "direction": "Kortedala via Sahlgrenska",
+          "platform": "C1",
+          "plannedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:38:00.0000000+01:00",
           "delayMin": 2,
           "cancelled": false
         },
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw0ODM2NXwxM3w4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "4",
-          "lineName": "Spårvagn 4",
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw4Mjc1fDJ8ODB8MTUxMjIwMjYiLCJJIjowfV19",
+          "line": "25",
+          "lineName": "Buss 25",
+          "transportMode": "bus",
+          "direction": "Hjalmar Brantingsplatsen",
+          "platform": "A2",
+          "plannedTime": "2026-12-15T08:27:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "delayMin": 11,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzY2OXwxMHw4MHwxNTEyMjAyNiIsIkkiOjB9XX0",
+          "line": "7",
+          "lineName": "Spårvagn 7",
           "transportMode": "tram",
-          "direction": "Angered",
+          "direction": "Tynnered",
+          "platform": "C1",
+          "plannedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "delayMin": 0,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwyODMwNHwwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "X5",
+          "lineName": "Buss X5",
+          "transportMode": "bus",
+          "direction": "Vallhamra, Påstigning fram",
+          "platform": "E1",
+          "plannedTime": "2026-12-15T08:35:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "delayMin": 3,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcyMHwxfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "5",
+          "lineName": "Spårvagn 5",
+          "transportMode": "tram",
+          "direction": "Länsmansgården",
+          "platform": "A2",
+          "plannedTime": "2026-12-15T08:35:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "delayMin": 4,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcxMHw2fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "7",
+          "lineName": "Spårvagn 7",
+          "transportMode": "tram",
+          "direction": "Bergsjön",
           "platform": "C2",
-          "plannedTime": "2026-12-14T11:16:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:17:00.0000000+01:00",
+          "plannedTime": "2026-12-15T08:35:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "delayMin": 4,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0NjAyN3wwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "18",
+          "lineName": "Buss 18",
+          "transportMode": "bus",
+          "direction": "Kallebäck",
+          "platform": "A1",
+          "plannedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:39:00.0000000+01:00",
           "delayMin": 1,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw1MTM2OHw4fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "11",
+          "lineName": "Spårvagn 11",
+          "transportMode": "tram",
+          "direction": "Bergsjön",
+          "platform": "C2",
+          "plannedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "delayMin": 0,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcxNXwzfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "3",
+          "lineName": "Spårvagn 3",
+          "transportMode": "tram",
+          "direction": "Kålltorp",
+          "platform": "B2",
+          "plannedTime": "2026-12-15T08:40:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:40:00.0000000+01:00",
+          "delayMin": 0,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwyNTc2M3wwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "25",
+          "lineName": "Buss 25",
+          "transportMode": "bus",
+          "direction": "Balltorp",
+          "platform": "A3",
+          "plannedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:40:00.0000000+01:00",
+          "delayMin": 2,
           "cancelled": false
         }
       ]
@@ -252,7 +252,7 @@
       "key": "centralstationen",
       "name": "Göteborg Centralstation",
       "gid": "9021014001950000",
-      "error": "GET https://ext-api.vasttrafik.se/pr/v4/stop-areas/9021014001950000/departures?maxDeparturesPerLineAndDirection=2&limit=20&includeOccupancy=false → 404: {\"type\":\"https://tools.ietf.org/html/rfc9110#section-15.5.5\",\"title\":\"Not Found\",\"status\":404,\"traceId\":\"00-2276a51a2a2734f0dca1eeaf5d771fac-7b3fb622c09f18bf-00\"}",
+      "error": "GET https://ext-api.vasttrafik.se/pr/v4/stop-areas/9021014001950000/departures?maxDeparturesPerLineAndDirection=2&limit=20&includeOccupancy=false → 404: {\"type\":\"https://tools.ietf.org/html/rfc9110#section-15.5.5\",\"title\":\"Not Found\",\"status\":404,\"traceId\":\"00-fbba4bd356f82c8f51210f76ac9c3e34-f1a347808b179fe2-00\"}",
       "departures": []
     },
     "korsvagen": {
@@ -261,242 +261,242 @@
       "gid": "9021014003980000",
       "departures": [
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw1MTc5Nnw3fDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "FLYG",
-          "lineName": "Flygbussarna",
-          "transportMode": "bus",
-          "direction": "Göteborg, Nils Ericson Terminalen",
-          "platform": "B3",
-          "plannedTime": "2026-12-14T11:02:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:10:00.0000000+01:00",
-          "delayMin": 8,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI3Mnw5fDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "6",
-          "lineName": "Spårvagn 6",
-          "transportMode": "tram",
-          "direction": "Kortedala",
-          "platform": "B2",
-          "plannedTime": "2026-12-14T11:08:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:10:00.0000000+01:00",
-          "delayMin": 2,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw0OTMxN3wxMnw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "63",
-          "lineName": "Buss 63",
-          "transportMode": "bus",
-          "direction": "Linnéplatsen, Påstigning fram",
-          "platform": "B1",
-          "plannedTime": "2026-12-14T11:08:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:10:00.0000000+01:00",
-          "delayMin": 2,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNzI5MHwxfDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "X6",
-          "lineName": "Buss X6",
-          "transportMode": "bus",
-          "direction": "Landvetter centrum, Påstigning fram",
-          "platform": "A4",
-          "plannedTime": "2026-12-14T10:58:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:11:00.0000000+01:00",
-          "delayMin": 13,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzODk0Nnw5fDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "61",
-          "lineName": "Buss 61",
-          "transportMode": "bus",
-          "direction": "Heden, Påstigning fram",
-          "platform": "B2",
-          "plannedTime": "2026-12-14T11:11:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:11:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw1NjU2NHw1fDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "X4",
-          "lineName": "Buss X4",
-          "transportMode": "bus",
-          "direction": "Mölnlycke, Påstigning fram",
-          "platform": "A4",
-          "plannedTime": "2026-12-14T11:09:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:12:00.0000000+01:00",
-          "delayMin": 3,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMDAzNXwxMXw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "FLYG",
-          "lineName": "Flygbussarna",
-          "transportMode": "bus",
-          "direction": "Landvetter Airport",
-          "platform": "A4",
-          "plannedTime": "2026-12-14T11:10:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:12:00.0000000+01:00",
-          "delayMin": 2,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI5MHwxfDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "6",
-          "lineName": "Spårvagn 6",
-          "transportMode": "tram",
-          "direction": "Länsmansgården via Sahlgrenska",
-          "platform": "B1",
-          "plannedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw0Njc2OHwzfDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "18",
-          "lineName": "Buss 18",
-          "transportMode": "bus",
-          "direction": "Backa",
-          "platform": "A2",
-          "plannedTime": "2026-12-14T11:14:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "delayMin": -1,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw0OTMxOHwxMnw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "61",
-          "lineName": "Buss 61",
-          "transportMode": "bus",
-          "direction": "Masthugget via Järntorget, Påstigning fram",
-          "platform": "B1",
-          "plannedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw1MTQ3MHw1fDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "100",
-          "lineName": "Buss 100",
-          "transportMode": "bus",
-          "direction": "Borås, Påstigning fram",
-          "platform": "A4",
-          "plannedTime": "2026-12-14T11:12:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "delayMin": 1,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw0ODM2MnwxNXw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "12",
-          "lineName": "Spårvagn 12",
-          "transportMode": "tram",
-          "direction": "Lindholmen",
-          "platform": "B2",
-          "plannedTime": "2026-12-14T11:14:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:14:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI3M3wxMnw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "8",
-          "lineName": "Spårvagn 8",
-          "transportMode": "tram",
-          "direction": "Angered",
-          "platform": "B2",
-          "plannedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:14:00.0000000+01:00",
-          "delayMin": 1,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw0ODM2MHwxNHw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "4",
-          "lineName": "Spårvagn 4",
-          "transportMode": "tram",
-          "direction": "Mölndal",
-          "platform": "A3",
-          "plannedTime": "2026-12-14T11:12:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:15:00.0000000+01:00",
-          "delayMin": 3,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw0ODM2NnwxMnw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "12",
-          "lineName": "Spårvagn 12",
-          "transportMode": "tram",
-          "direction": "Mölndal",
-          "platform": "B1",
-          "plannedTime": "2026-12-14T11:16:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:16:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwyMzYyfDl8ODB8MTQxMjIwMjYiLCJJIjowfV19",
-          "line": "63",
-          "lineName": "Buss 63",
-          "transportMode": "bus",
-          "direction": "Heden, Påstigning fram",
-          "platform": "B2",
-          "plannedTime": "2026-12-14T11:16:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:16:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw0Njc2NXw0fDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "18",
-          "lineName": "Buss 18",
-          "transportMode": "bus",
-          "direction": "Kallebäck",
-          "platform": "A3",
-          "plannedTime": "2026-12-14T11:15:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:16:00.0000000+01:00",
-          "delayMin": 1,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI5NHwwfDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcyMnwwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
           "line": "5",
           "lineName": "Spårvagn 5",
           "transportMode": "tram",
           "direction": "Länsmansgården",
           "platform": "A2",
-          "plannedTime": "2026-12-14T11:16:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:16:00.0000000+01:00",
+          "plannedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:36:00.0000000+01:00",
           "delayMin": 0,
           "cancelled": false
         },
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNzI4NXwyfDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "X6",
-          "lineName": "Buss X6",
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw1NTgwN3wwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "X4",
+          "lineName": "Buss X4",
           "transportMode": "bus",
-          "direction": "Landvetter centrum, Påstigning fram",
+          "direction": "Mölnlycke, Påstigning fram",
           "platform": "A4",
-          "plannedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:17:00.0000000+01:00",
+          "plannedTime": "2026-12-15T08:26:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "delayMin": 10,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw1NTgwOXwwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "X4",
+          "lineName": "Buss X4",
+          "transportMode": "bus",
+          "direction": "Mölnlycke, Påstigning fram",
+          "platform": "A4",
+          "plannedTime": "2026-12-15T08:30:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "delayMin": 6,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0NzY0NXw4fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "12",
+          "lineName": "Spårvagn 12",
+          "transportMode": "tram",
+          "direction": "Mölndal",
+          "platform": "B1",
+          "plannedTime": "2026-12-15T08:31:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:37:00.0000000+01:00",
+          "delayMin": 6,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzODE4NXw2fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "61",
+          "lineName": "Buss 61",
+          "transportMode": "bus",
+          "direction": "Heden, Påstigning fram",
+          "platform": "B2",
+          "plannedTime": "2026-12-15T08:37:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:37:00.0000000+01:00",
+          "delayMin": 0,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzY5Nnw1fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "6",
+          "lineName": "Spårvagn 6",
+          "transportMode": "tram",
+          "direction": "Kortedala",
+          "platform": "B2",
+          "plannedTime": "2026-12-15T08:31:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "delayMin": 7,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw1NTgxMnwxfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "X4",
+          "lineName": "Buss X4",
+          "transportMode": "bus",
+          "direction": "Kungälv, Påstigning fram",
+          "platform": "A2",
+          "plannedTime": "2026-12-15T08:31:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "delayMin": 7,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw1NTgxNHwwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "X4",
+          "lineName": "Buss X4",
+          "transportMode": "bus",
+          "direction": "Höga Hallar via Mölnlycke, Påstigning fram",
+          "platform": "A4",
+          "plannedTime": "2026-12-15T08:35:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "delayMin": 3,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0NjAxN3wxMnw4MHwxNTEyMjAyNiIsIkkiOjB9XX0",
+          "line": "18",
+          "lineName": "Buss 18",
+          "transportMode": "bus",
+          "direction": "Kallebäck",
+          "platform": "A3",
+          "plannedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "delayMin": 2,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0NjAzMHwwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "18",
+          "lineName": "Buss 18",
+          "transportMode": "bus",
+          "direction": "Backa",
+          "platform": "A2",
+          "plannedTime": "2026-12-15T08:37:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "delayMin": 1,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcxN3wyfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "6",
+          "lineName": "Spårvagn 6",
+          "transportMode": "tram",
+          "direction": "Länsmansgården via Sahlgrenska",
+          "platform": "B1",
+          "plannedTime": "2026-12-15T08:35:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "delayMin": 3,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0NzY0NXw5fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "12",
+          "lineName": "Spårvagn 12",
+          "transportMode": "tram",
+          "direction": "Mölndal",
+          "platform": "B1",
+          "plannedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "delayMin": 0,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw1NTgyOXwwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "X4",
+          "lineName": "Buss X4",
+          "transportMode": "bus",
+          "direction": "Kungälv, Påstigning fram",
+          "platform": "A2",
+          "plannedTime": "2026-12-15T08:35:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:39:00.0000000+01:00",
           "delayMin": 4,
           "cancelled": false
         },
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw0OTMxN3wxM3w4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw1MDQzMHwwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "X6",
+          "lineName": "Buss X6",
+          "transportMode": "bus",
+          "direction": "Göteborg, Volvo Torslanda, Påstigning fram",
+          "platform": "A2",
+          "plannedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "delayMin": 0,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0NzY0OHw3fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "4",
+          "lineName": "Spårvagn 4",
+          "transportMode": "tram",
+          "direction": "Mölndal",
+          "platform": "A3",
+          "plannedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "delayMin": 3,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0ODYwMnwxNHw4MHwxNTEyMjAyNiIsIkkiOjB9XX0",
+          "line": "61",
+          "lineName": "Buss 61",
+          "transportMode": "bus",
+          "direction": "Masthugget via Järntorget, Påstigning fram",
+          "platform": "B1",
+          "plannedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "delayMin": 3,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwyOTUzMHw1fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "FLYG",
+          "lineName": "Flygbussarna",
+          "transportMode": "bus",
+          "direction": "Landvetter Airport",
+          "platform": "A4",
+          "plannedTime": "2026-12-15T08:30:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "delayMin": 9,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0NzY0MnwxfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "4",
+          "lineName": "Spårvagn 4",
+          "transportMode": "tram",
+          "direction": "Angered",
+          "platform": "A2",
+          "plannedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:40:00.0000000+01:00",
+          "delayMin": 1,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0ODYwNXw0fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
           "line": "63",
           "lineName": "Buss 63",
           "transportMode": "bus",
           "direction": "Linnéplatsen, Påstigning fram",
           "platform": "B1",
-          "plannedTime": "2026-12-14T11:18:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:18:00.0000000+01:00",
+          "plannedTime": "2026-12-15T08:40:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:40:00.0000000+01:00",
+          "delayMin": 0,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw4OTkwfDV8ODB8MTUxMjIwMjYiLCJJIjowfV19",
+          "line": "63",
+          "lineName": "Buss 63",
+          "transportMode": "bus",
+          "direction": "Heden, Påstigning fram",
+          "platform": "B2",
+          "plannedTime": "2026-12-15T08:40:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:40:00.0000000+01:00",
           "delayMin": 0,
           "cancelled": false
         }
@@ -508,287 +508,249 @@
       "gid": "9021014003640000",
       "departures": [
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI3OHwxMXw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "3",
-          "lineName": "Spårvagn 3",
-          "transportMode": "tram",
-          "direction": "Kålltorp",
-          "platform": "B",
-          "plannedTime": "2026-12-14T11:08:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:10:00.0000000+01:00",
-          "delayMin": 2,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI1OXwxM3w4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "1",
-          "lineName": "Spårvagn 1",
-          "transportMode": "tram",
-          "direction": "Tynnered",
-          "platform": "D",
-          "plannedTime": "2026-12-14T11:10:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:10:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw0MDc4OXw3fDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "X2",
-          "lineName": "Buss X2",
-          "transportMode": "bus",
-          "direction": "Billdal, Påstigning fram",
-          "platform": "F",
-          "plannedTime": "2026-12-14T11:10:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:10:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI3MnwxMXw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "6",
-          "lineName": "Spårvagn 6",
-          "transportMode": "tram",
-          "direction": "Kortedala via Sahlgrenska",
-          "platform": "D",
-          "plannedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:13:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI2NXwxMnw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "3",
-          "lineName": "Spårvagn 3",
-          "transportMode": "tram",
-          "direction": "Marklandsgatan",
-          "platform": "A",
-          "plannedTime": "2026-12-14T11:11:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:14:00.0000000+01:00",
-          "delayMin": 3,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw1MjA2NXwxM3w4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw1MTM2OHwxfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
           "line": "11",
           "lineName": "Spårvagn 11",
           "transportMode": "tram",
           "direction": "Bergsjön",
           "platform": "B",
-          "plannedTime": "2026-12-14T11:12:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:14:00.0000000+01:00",
-          "delayMin": 2,
+          "plannedTime": "2026-12-15T07:37:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "delayMin": 59,
           "cancelled": false
         },
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI5M3wxfDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "9",
-          "lineName": "Spårvagn 9",
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcwM3wzfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "3",
+          "lineName": "Spårvagn 3",
           "transportMode": "tram",
-          "direction": "Angered",
-          "platform": "B",
-          "plannedTime": "2026-12-14T11:14:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:16:00.0000000+01:00",
-          "delayMin": 2,
+          "direction": "Marklandsgatan",
+          "platform": "A",
+          "plannedTime": "2026-12-15T08:28:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "delayMin": 8,
           "cancelled": false
         },
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw0ODM1OXwxNHw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0MDA0MXwwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "X2",
+          "lineName": "Buss X2",
+          "transportMode": "bus",
+          "direction": "Operan, Påstigning fram",
+          "platform": "E",
+          "plannedTime": "2026-12-15T08:28:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "delayMin": 8,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcyMXwwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "3",
+          "lineName": "Spårvagn 3",
+          "transportMode": "tram",
+          "direction": "Marklandsgatan",
+          "platform": "A",
+          "plannedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "delayMin": 0,
+          "cancelled": true
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0NzYzNXw5fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
           "line": "11",
           "lineName": "Spårvagn 11",
           "transportMode": "tram",
           "direction": "Saltholmen",
           "platform": "A",
-          "plannedTime": "2026-12-14T11:15:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:16:00.0000000+01:00",
-          "delayMin": 1,
+          "plannedTime": "2026-12-15T08:31:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:37:00.0000000+01:00",
+          "delayMin": 6,
           "cancelled": false
         },
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI2N3wxM3w4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "1",
-          "lineName": "Spårvagn 1",
-          "transportMode": "tram",
-          "direction": "Östra Sjukhuset",
-          "platform": "C",
-          "plannedTime": "2026-12-14T11:17:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:17:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw0OTMxOHwxMHw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "61",
-          "lineName": "Buss 61",
-          "transportMode": "bus",
-          "direction": "Masthugget, Påstigning fram",
-          "platform": "F",
-          "plannedTime": "2026-12-14T11:17:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:17:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzODk0NnwxMnw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "61",
-          "lineName": "Buss 61",
-          "transportMode": "bus",
-          "direction": "Heden, Påstigning fram",
-          "platform": "E",
-          "plannedTime": "2026-12-14T11:17:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:18:00.0000000+01:00",
-          "delayMin": 1,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI5MHwwfDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "6",
-          "lineName": "Spårvagn 6",
-          "transportMode": "tram",
-          "direction": "Länsmansgården",
-          "platform": "C",
-          "plannedTime": "2026-12-14T11:19:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:19:00.0000000+01:00",
-          "delayMin": 0,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI3OHwxMnw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "3",
-          "lineName": "Spårvagn 3",
-          "transportMode": "tram",
-          "direction": "Kålltorp",
-          "platform": "B",
-          "plannedTime": "2026-12-14T11:18:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:19:00.0000000+01:00",
-          "delayMin": 1,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI1MXwxNHw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcwOXw2fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
           "line": "9",
           "lineName": "Spårvagn 9",
           "transportMode": "tram",
           "direction": "Kungssten",
           "platform": "A",
-          "plannedTime": "2026-12-14T11:16:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:19:00.0000000+01:00",
-          "delayMin": 3,
+          "plannedTime": "2026-12-15T08:32:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:37:00.0000000+01:00",
+          "delayMin": 5,
           "cancelled": false
         },
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI1OXwxNHw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "1",
-          "lineName": "Spårvagn 1",
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcxN3wwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "6",
+          "lineName": "Spårvagn 6",
           "transportMode": "tram",
-          "direction": "Tynnered",
-          "platform": "D",
-          "plannedTime": "2026-12-14T11:20:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:20:00.0000000+01:00",
-          "delayMin": 0,
+          "direction": "Länsmansgården",
+          "platform": "C",
+          "plannedTime": "2026-12-15T08:32:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:37:00.0000000+01:00",
+          "delayMin": 5,
           "cancelled": false
         },
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI2NXwxM3w4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "3",
-          "lineName": "Spårvagn 3",
-          "transportMode": "tram",
-          "direction": "Marklandsgatan",
-          "platform": "A",
-          "plannedTime": "2026-12-14T11:21:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:23:00.0000000+01:00",
-          "delayMin": 2,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw1MjA2NXwxNHw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
-          "line": "11",
-          "lineName": "Spårvagn 11",
-          "transportMode": "tram",
-          "direction": "Bergsjön",
-          "platform": "B",
-          "plannedTime": "2026-12-14T11:22:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:23:00.0000000+01:00",
-          "delayMin": 1,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXw0MDc5MXwxfDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
-          "line": "X2",
-          "lineName": "Buss X2",
-          "transportMode": "bus",
-          "direction": "Klareberg, Påstigning fram",
-          "platform": "E",
-          "plannedTime": "2026-12-14T11:17:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:23:00.0000000+01:00",
-          "delayMin": 6,
-          "cancelled": false
-        },
-        {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI5M3wyfDgwfDE0MTIyMDI2IiwiSSI6MH1dfQ",
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcwMHw4fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
           "line": "9",
           "lineName": "Spårvagn 9",
           "transportMode": "tram",
           "direction": "Angered",
           "platform": "B",
-          "plannedTime": "2026-12-14T11:24:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:25:00.0000000+01:00",
-          "delayMin": 1,
+          "plannedTime": "2026-12-15T08:26:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "delayMin": 12,
           "cancelled": false
         },
         {
-          "detailsRef": "eyJUIjpbeyJSIjoiMXwzNDI3MnwxMnw4MHwxNDEyMjAyNiIsIkkiOjB9XX0",
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0ODYwMnwxMXw4MHwxNTEyMjAyNiIsIkkiOjB9XX0",
+          "line": "61",
+          "lineName": "Buss 61",
+          "transportMode": "bus",
+          "direction": "Masthugget, Påstigning fram",
+          "platform": "F",
+          "plannedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:38:00.0000000+01:00",
+          "delayMin": 0,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0MDA0M3wwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "X2",
+          "lineName": "Buss X2",
+          "transportMode": "bus",
+          "direction": "Operan, Påstigning fram",
+          "platform": "E",
+          "plannedTime": "2026-12-15T08:36:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "delayMin": 3,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzODE4NXw5fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "61",
+          "lineName": "Buss 61",
+          "transportMode": "bus",
+          "direction": "Heden, Påstigning fram",
+          "platform": "E",
+          "plannedTime": "2026-12-15T08:35:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "delayMin": 4,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcyN3wwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "3",
+          "lineName": "Spårvagn 3",
+          "transportMode": "tram",
+          "direction": "Kålltorp",
+          "platform": "B",
+          "plannedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "delayMin": 0,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzY4OHwxfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "9",
+          "lineName": "Spårvagn 9",
+          "transportMode": "tram",
+          "direction": "Angered",
+          "platform": "B",
+          "plannedTime": "2026-12-15T08:34:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "delayMin": 5,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcxOXwxfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
           "line": "6",
           "lineName": "Spårvagn 6",
           "transportMode": "tram",
           "direction": "Kortedala via Sahlgrenska",
           "platform": "D",
-          "plannedTime": "2026-12-14T11:23:00.0000000+01:00",
-          "estimatedTime": "2026-12-14T11:26:00.0000000+01:00",
+          "plannedTime": "2026-12-15T08:34:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:40:00.0000000+01:00",
+          "delayMin": 6,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw1OTE5MXwwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "X",
+          "lineName": "Spårvagn X",
+          "transportMode": "tram",
+          "direction": "Frihamnen via Stenpiren",
+          "platform": "C",
+          "plannedTime": "2026-12-15T08:34:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:40:00.0000000+01:00",
+          "delayMin": 6,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcwOXw3fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "9",
+          "lineName": "Spårvagn 9",
+          "transportMode": "tram",
+          "direction": "Kungssten",
+          "platform": "A",
+          "plannedTime": "2026-12-15T08:40:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:40:00.0000000+01:00",
+          "delayMin": 0,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0MDA0MnwwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "X2",
+          "lineName": "Buss X2",
+          "transportMode": "bus",
+          "direction": "Klareberg, Påstigning fram",
+          "platform": "E",
+          "plannedTime": "2026-12-15T08:40:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:41:00.0000000+01:00",
+          "delayMin": 1,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0MDA0NHwwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "X2",
+          "lineName": "Buss X2",
+          "transportMode": "bus",
+          "direction": "Billdal, Påstigning fram",
+          "platform": "F",
+          "plannedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:42:00.0000000+01:00",
           "delayMin": 3,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXw0MDAzOXwwfDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "X2",
+          "lineName": "Buss X2",
+          "transportMode": "bus",
+          "direction": "Klareberg, Påstigning fram",
+          "platform": "E",
+          "plannedTime": "2026-12-15T08:32:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:43:00.0000000+01:00",
+          "delayMin": 11,
+          "cancelled": false
+        },
+        {
+          "detailsRef": "eyJUIjpbeyJSIjoiMXwzMzcwNHw4fDgwfDE1MTIyMDI2IiwiSSI6MH1dfQ",
+          "line": "1",
+          "lineName": "Spårvagn 1",
+          "transportMode": "tram",
+          "direction": "Östra Sjukhuset",
+          "platform": "C",
+          "plannedTime": "2026-12-15T08:39:00.0000000+01:00",
+          "estimatedTime": "2026-12-15T08:43:00.0000000+01:00",
+          "delayMin": 4,
           "cancelled": false
         }
       ]
     }
   },
   "situations": [
-    {
-      "id": "RT3107897",
-      "title": "Fritidsvägen läge A är flyttad cirka 40 meter efter ordinarie hållplatsläge.",
-      "description": "Gäller från 13 december klockan 04:00 och tills vidare.",
-      "severity": "slight",
-      "creationTime": "2026-12-11T13:48:46.161+01:00",
-      "startTime": "2026-12-13T04:00:00+01:00",
-      "endTime": "2026-12-27T04:00:00+01:00",
-      "affectedLines": [
-        "62"
-      ]
-    },
-    {
-      "id": "RT3114393",
-      "title": "Nya stadens torg läge B är indragen.",
-      "description": "Närmaste hållplats är Lidköpings resecentrum läge K. Orsaken är nyårsfirande. Gäller 31 december mellan klockan 15:00 och 18:00.",
-      "severity": "slight",
-      "creationTime": "2026-12-11T13:48:46.177+01:00",
-      "startTime": "2026-12-31T13:00:00+01:00",
-      "endTime": "2026-12-31T18:00:00+01:00",
-      "affectedLines": [
-        "2"
-      ]
-    },
-    {
-      "id": "RT3107304",
-      "title": "Björkris norra är indragen.",
-      "description": "Närmaste hållplats är Haramossevägen. Orsaken är vägarbete. Gäller från 30 november klockan 04:00 till 14 december klockan 23:30.",
-      "severity": "slight",
-      "creationTime": "2026-12-11T13:48:46.052+01:00",
-      "startTime": "2026-11-30T04:00:00+01:00",
-      "endTime": "2026-12-14T23:30:00+01:00",
-      "affectedLines": [
-        "5",
-        "717",
-        "717"
-      ]
-    },
     {
       "id": "RT3048043",
       "title": "Linje 401 är indragen nattetid mellan Eriksdal och Angered Centrum.",
@@ -800,16 +762,6 @@
       "affectedLines": [
         "401"
       ]
-    },
-    {
-      "id": "RT3027826",
-      "title": "Linje 830, Kompanivägen och Lilla Torget är indragna.",
-      "description": "Närmaste hållplats är Uddevalla östra. Orsaken är vägarbete. Gäller från 18 augusti klockan 07:30 till 14 december klockan 16:30.",
-      "severity": "slight",
-      "creationTime": "2026-12-11T13:48:46.083+01:00",
-      "startTime": "2026-08-18T07:00:00+02:00",
-      "endTime": "2026-12-14T16:30:00+01:00",
-      "affectedLines": []
     },
     {
       "id": "RT3117082",
@@ -847,54 +799,6 @@
       "affectedLines": [
         "86",
         "757"
-      ]
-    },
-    {
-      "id": "RT2882069",
-      "title": "Blekets förskola, läge A/B är flyttad cirka 130 meter till korsningen Helenedalsvägen/Blekevägen.",
-      "description": "Orsaken är hållplatsarbete vid ordinarie lägen. Gäller från 2 februari 2026 klockan 04:00 till 2 februari 2028 klockan 03:59.",
-      "severity": "slight",
-      "creationTime": "2026-12-11T13:48:45.771+01:00",
-      "startTime": "2026-02-02T04:00:00+01:00",
-      "endTime": "2028-02-02T03:59:00+01:00",
-      "affectedLines": [
-        "2"
-      ]
-    },
-    {
-      "id": "RT2638120",
-      "title": "Lasarettet Alingsås, läge B är flyttad till Sävevägen 27.",
-      "description": "Detta gäller från 3 mars 2025 klockan 04:00 till 3 mars 2027 klockan 00:00. Orsaken är planerat vägarbete.",
-      "severity": "slight",
-      "creationTime": "2026-12-11T13:48:45.864+01:00",
-      "startTime": "2025-03-03T04:00:00+01:00",
-      "endTime": "2027-03-03T00:00:00+01:00",
-      "affectedLines": [
-        "3"
-      ]
-    },
-    {
-      "id": "RT2934056",
-      "title": "Linje 2 är indragen mellan Rådmansvägen och Sjömansvägen.",
-      "description": "Närmaste hållplats är Borgmästarevägen, Gråbovägen och Ängabo. Orsaken är vägarbete. Gäller tills vidare.",
-      "severity": "slight",
-      "creationTime": "2026-12-11T13:48:45.896+01:00",
-      "startTime": "2026-03-24T00:01:00+01:00",
-      "endTime": "2038-01-18T03:14:00+01:00",
-      "affectedLines": [
-        "2"
-      ]
-    },
-    {
-      "id": "RT3097632",
-      "title": "Vättleskolan, läge B är flyttad cirka 80 meter från ordinarie läge till bilkörfältet.",
-      "description": "Orsaken är vägarbete. Gäller från 18 november klockan 04:00 till 23 december klockan 16:00.",
-      "severity": "slight",
-      "creationTime": "2026-12-11T13:48:46.005+01:00",
-      "startTime": "2026-11-20T04:00:00+01:00",
-      "endTime": "2026-12-23T23:59:00+01:00",
-      "affectedLines": [
-        "76"
       ]
     },
     {
@@ -949,6 +853,42 @@
       ]
     },
     {
+      "id": "RT2882069",
+      "title": "Blekets förskola, läge A/B är flyttad cirka 130 meter till korsningen Helenedalsvägen/Blekevägen.",
+      "description": "Orsaken är hållplatsarbete vid ordinarie lägen. Gäller från 2 februari 2026 klockan 04:00 till 2 februari 2028 klockan 03:59.",
+      "severity": "slight",
+      "creationTime": "2026-12-11T13:48:45.771+01:00",
+      "startTime": "2026-02-02T04:00:00+01:00",
+      "endTime": "2028-02-02T03:59:00+01:00",
+      "affectedLines": [
+        "2"
+      ]
+    },
+    {
+      "id": "RT2638120",
+      "title": "Lasarettet Alingsås, läge B är flyttad till Sävevägen 27.",
+      "description": "Detta gäller från 3 mars 2025 klockan 04:00 till 3 mars 2027 klockan 00:00. Orsaken är planerat vägarbete.",
+      "severity": "slight",
+      "creationTime": "2026-12-11T13:48:45.864+01:00",
+      "startTime": "2025-03-03T04:00:00+01:00",
+      "endTime": "2027-03-03T00:00:00+01:00",
+      "affectedLines": [
+        "3"
+      ]
+    },
+    {
+      "id": "RT2934056",
+      "title": "Linje 2 är indragen mellan Rådmansvägen och Sjömansvägen.",
+      "description": "Närmaste hållplats är Borgmästarevägen, Gråbovägen och Ängabo. Orsaken är vägarbete. Gäller tills vidare.",
+      "severity": "slight",
+      "creationTime": "2026-12-11T13:48:45.896+01:00",
+      "startTime": "2026-03-24T00:01:00+01:00",
+      "endTime": "2038-01-18T03:14:00+01:00",
+      "affectedLines": [
+        "2"
+      ]
+    },
+    {
       "id": "RT2947600",
       "title": "Anropsstyrd trafik kör mellan Ängabo Centrum och Vimpeln via mellanliggande hållplatser måndag till fredag, dagtid mellan klockan 09:00-14:00.",
       "description": "Förbeställ din resa på telefon 0771-91 90 90 senast en timme innan du ska resa. En bil eller mindre buss hämtar dig på din hållplats.",
@@ -962,6 +902,30 @@
       ]
     },
     {
+      "id": "RT3107897",
+      "title": "Fritidsvägen läge A är flyttad cirka 40 meter efter ordinarie hållplatsläge.",
+      "description": "Gäller från 13 december klockan 04:00 och tills vidare.",
+      "severity": "slight",
+      "creationTime": "2026-12-11T13:48:46.161+01:00",
+      "startTime": "2026-12-13T04:00:00+01:00",
+      "endTime": "2026-12-27T04:00:00+01:00",
+      "affectedLines": [
+        "62"
+      ]
+    },
+    {
+      "id": "RT3114393",
+      "title": "Nya stadens torg läge B är indragen.",
+      "description": "Närmaste hållplats är Lidköpings resecentrum läge K. Orsaken är nyårsfirande. Gäller 31 december mellan klockan 15:00 och 18:00.",
+      "severity": "slight",
+      "creationTime": "2026-12-11T13:48:46.177+01:00",
+      "startTime": "2026-12-31T13:00:00+01:00",
+      "endTime": "2026-12-31T18:00:00+01:00",
+      "affectedLines": [
+        "2"
+      ]
+    },
+    {
       "id": "RT3121253",
       "title": "Linje 5, Jonstorpsgatan är indragen mot Sjukhuset.",
       "description": "Närmaste hållplats är Lassagårdsgatan. Orsaken är vägarbete. Gäller från 13 december till 31 mars.",
@@ -972,52 +936,6 @@
       "affectedLines": [
         "5"
       ]
-    },
-    {
-      "id": "RT2512438",
-      "title": "Västtågen linje 71, 73 och SJ Regionaltåg mellan Göteborg, Alingsås, Skövde och Töreboda, vissa tåg ersätts i perioder med ersättningsbuss på olika delar av sträckan.",
-      "description": "Sök din resa i appen To Go.",
-      "severity": "slight",
-      "creationTime": "2026-12-14T08:40:30.784+01:00",
-      "startTime": "2026-12-11T09:37:00+01:00",
-      "endTime": "2027-12-31T23:59:00+01:00",
-      "affectedLines": [
-        "71",
-        "71",
-        "73",
-        "73",
-        "TÅG"
-      ]
-    },
-    {
-      "id": "RT3123103",
-      "title": "Västtågen linje 81 klockan 11:59 är inställt och ersätts med buss linje 81A från Dingle station till Strömstad station.",
-      "description": "Orsaken är elfel. Du hittar ersättningstrafiken i appen To Go.",
-      "severity": "normal",
-      "creationTime": "2026-12-14T09:22:19.854+01:00",
-      "startTime": "2026-12-13T18:09:00+01:00",
-      "endTime": "2026-12-14T12:56:00+01:00",
-      "affectedLines": []
-    },
-    {
-      "id": "RT3123105",
-      "title": "Västtågen linje 81 klockan 14:53 är inställt och ersätts med buss linje 81A från Dingle station till Strömstad station.",
-      "description": "Orsaken är elfel. Du hittar ersättningstrafiken i appen To Go.",
-      "severity": "normal",
-      "creationTime": "2026-12-14T09:22:05.898+01:00",
-      "startTime": "2026-12-14T04:00:00+01:00",
-      "endTime": "2026-12-14T15:51:00+01:00",
-      "affectedLines": []
-    },
-    {
-      "id": "RT3123109",
-      "title": "Västtågen linje 81 klockan 13:52 är inställt från Strömstad station till Dingle station.",
-      "description": "Från Strömstad station till Trollhättan resecentrum ersätter buss linje 81A. Från Trollhättan resecentrum mot Göteborg kan du resa med Västtågen linje 82 som avgår klockan 16:34. Orsaken är elfel. Du hittar ersättningstrafiken i appen To Go.",
-      "severity": "normal",
-      "creationTime": "2026-12-14T09:21:55.676+01:00",
-      "startTime": "2026-12-14T04:00:00+01:00",
-      "endTime": "2026-12-14T14:54:00+01:00",
-      "affectedLines": []
     },
     {
       "id": "RT3117741",
@@ -1052,45 +970,6 @@
       ]
     },
     {
-      "id": "RT2613327",
-      "title": "Västtågen linje 77, 88 och Öresundståg mellan Göteborg och Kungsbacka/Varberg ersätts periodvis med nästa avgång, övrig kollektivtrafik eller ersättningsbuss.",
-      "description": "Vissa tåg kör efter nya tider. För aktuell avgångstid eller resväg sök din resa i appen To Go eller Reseplaneraren. Orsaken är banarbete.",
-      "severity": "slight",
-      "creationTime": "2026-12-14T09:35:30.243+01:00",
-      "startTime": "2026-12-11T08:39:00+01:00",
-      "endTime": "2027-12-31T23:59:00+01:00",
-      "affectedLines": [
-        "77",
-        "77",
-        "88",
-        "88",
-        "TÅG"
-      ]
-    },
-    {
-      "id": "RT3108203",
-      "title": "Västtågen linje 74 mellan Göteborg och Örebro ersätts periodvis med annan avgång eller ersättningsbuss.",
-      "description": "Vissa tåg kör efter nya avgångstider. Sök din resa i appen To Go.",
-      "severity": "slight",
-      "creationTime": "2026-12-14T09:35:38.15+01:00",
-      "startTime": "2026-12-11T09:05:00+01:00",
-      "endTime": "2027-12-31T23:59:00+01:00",
-      "affectedLines": [
-        "74",
-        "74"
-      ]
-    },
-    {
-      "id": "RT3123115",
-      "title": "Västtågen linje 81 klockan 16:01 är inställt från Strömstad station till Dingle station.",
-      "description": "Från Strömstad station till Trollhättan resecentrum ersätter buss linje 81A. Från Trollhättan resecentrum mot Göteborg kan du resa med Västtågen linje 82 som avgår klockan 18:34. Orsaken är elfel. Du hittar ersättningstrafiken i appen To Go.",
-      "severity": "normal",
-      "creationTime": "2026-12-14T09:21:39.627+01:00",
-      "startTime": "2026-12-14T04:00:00+01:00",
-      "endTime": "2026-12-14T16:58:00+01:00",
-      "affectedLines": []
-    },
-    {
       "id": "RT3123524",
       "title": "Kollektivtrafiken kör andra vägar i centrala Göteborg under Sylvesterloppet.",
       "description": "Sök din resa i appen To Go. Räkna med längre restid. Gäller den 31 december olika tider mellan klockan 11:45-14:15.",
@@ -1121,6 +1000,51 @@
       "endTime": "2026-12-31T23:59:00+01:00",
       "affectedLines": [
         "85"
+      ]
+    },
+    {
+      "id": "RT2613327",
+      "title": "Västtågen linje 77, 88 och Öresundståg mellan Göteborg och Kungsbacka/Varberg ersätts periodvis med nästa avgång, övrig kollektivtrafik eller ersättningsbuss.",
+      "description": "Vissa tåg kör efter nya tider. För aktuell avgångstid eller resväg sök din resa i appen To Go eller Reseplaneraren. Orsaken är banarbete.",
+      "severity": "slight",
+      "creationTime": "2026-12-14T09:35:30.243+01:00",
+      "startTime": "2026-12-11T08:39:00+01:00",
+      "endTime": "2027-12-31T23:59:00+01:00",
+      "affectedLines": [
+        "77",
+        "77",
+        "88",
+        "88",
+        "TÅG"
+      ]
+    },
+    {
+      "id": "RT3108203",
+      "title": "Västtågen linje 74 mellan Göteborg och Örebro ersätts periodvis med annan avgång eller ersättningsbuss.",
+      "description": "Vissa tåg kör efter nya avgångstider. Sök din resa i appen To Go.",
+      "severity": "slight",
+      "creationTime": "2026-12-14T09:35:38.15+01:00",
+      "startTime": "2026-12-11T09:05:00+01:00",
+      "endTime": "2027-12-31T23:59:00+01:00",
+      "affectedLines": [
+        "74",
+        "74"
+      ]
+    },
+    {
+      "id": "RT2512438",
+      "title": "Västtågen linje 71, 73 och SJ Regionaltåg mellan Göteborg, Alingsås, Skövde och Töreboda, vissa tåg ersätts i perioder med ersättningsbuss på olika delar av sträckan.",
+      "description": "Sök din resa i appen To Go.",
+      "severity": "slight",
+      "creationTime": "2026-12-14T08:40:30.784+01:00",
+      "startTime": "2026-12-11T09:37:00+01:00",
+      "endTime": "2027-12-31T23:59:00+01:00",
+      "affectedLines": [
+        "71",
+        "71",
+        "73",
+        "73",
+        "TÅG"
       ]
     },
     {
@@ -1177,16 +1101,6 @@
       ]
     },
     {
-      "id": "RT3123716",
-      "title": "Linje 100 klockan 09:52 är inställd från Åkareplatsen till Borås resecentrum.",
-      "description": "Orsaken är olycka. Sök din resa i appen To Go.",
-      "severity": "normal",
-      "creationTime": "2026-12-14T10:13:17.527+01:00",
-      "startTime": "2026-12-14T10:13:00+01:00",
-      "endTime": "2026-12-15T03:45:00+01:00",
-      "affectedLines": []
-    },
-    {
       "id": "RT3119980",
       "title": "Solkatten läge A är indragen för alla linjer.",
       "description": "Närtrafiken går som vanligt. Närmaste hållplats är Lerum station. Gäller från 13 december och tills vidare. Orsaken är arbete med nytt resecentrum vid Lerum station.",
@@ -1206,36 +1120,6 @@
       ]
     },
     {
-      "id": "RT3123756",
-      "title": "Västtågen linje 74 klockan 10:29 är försenat från Lidköpings resecentrum mot Göteborg.",
-      "description": "Orsaken är tågmöte.",
-      "severity": "slight",
-      "creationTime": "2026-12-14T10:57:56.088+01:00",
-      "startTime": "2026-12-14T10:57:00+01:00",
-      "endTime": "2026-12-14T12:30:00+01:00",
-      "affectedLines": []
-    },
-    {
-      "id": "RT3123117",
-      "title": "Västtågen linje 81 klockan 18:09 är inställt och ersätts med buss linje 81A från Strömstad station till Dingle station.",
-      "description": "Orsaken är elfel. Du hittar ersättningstrafiken i appen To Go.",
-      "severity": "normal",
-      "creationTime": "2026-12-14T11:01:22.657+01:00",
-      "startTime": "2026-12-14T04:00:00+01:00",
-      "endTime": "2026-12-14T19:15:00+01:00",
-      "affectedLines": []
-    },
-    {
-      "id": "RT3123113",
-      "title": "Västtågen linje 81 klockan 16:57 är inställt och ersätts med buss linje 81A från Dingle station till Strömstad station.",
-      "description": "Orsaken är elfel. Du hittar ersättningstrafiken i appen To Go.",
-      "severity": "normal",
-      "creationTime": "2026-12-14T11:00:40.883+01:00",
-      "startTime": "2026-12-14T04:00:00+01:00",
-      "endTime": "2026-12-14T18:00:00+01:00",
-      "affectedLines": []
-    },
-    {
       "id": "RT3121122",
       "title": "Linje 281, Sjumansholmen är indragen.",
       "description": "Orsaken är underhållsarbete. Gäller från 13 december 2026 klockan 04:00 till 31 mars 2027 klockan 23:00.",
@@ -1248,22 +1132,201 @@
       ]
     },
     {
-      "id": "RT3123772",
-      "title": "Linje X5 klockan 10:27 är inställd från Ljungkullen till Frölunda Torg.",
-      "description": "Orsaken är tidigare köbildning. Sök din resa i appen To Go.",
+      "id": "RT3097632",
+      "title": "Vättleskolan, läge B är flyttad cirka 80 meter efter ordinarie läge mot Angered centrum.",
+      "description": "Orsaken är vägarbete. Gäller från 18 november klockan 04:00 till 29 januari klockan 16:00.",
+      "severity": "slight",
+      "creationTime": "2026-12-14T13:40:40.412+01:00",
+      "startTime": "2026-11-20T04:00:00+01:00",
+      "endTime": "2027-01-29T16:00:00+01:00",
+      "affectedLines": [
+        "76"
+      ]
+    },
+    {
+      "id": "RT3123808",
+      "title": "Linje X6, Bergslagsparken är indragen mot Lilla Varholmen.",
+      "description": "Närmaste hållplats är Drottningtorget läge B2. Orsaken är trafikhinder.",
       "severity": "normal",
-      "creationTime": "2026-12-14T11:03:54.703+01:00",
-      "startTime": "2026-12-14T11:03:00+01:00",
-      "endTime": "2026-12-14T11:15:00+01:00",
+      "creationTime": "2026-12-14T18:13:25.461+01:00",
+      "startTime": "2026-12-14T13:43:00+01:00",
+      "endTime": "2026-12-15T12:00:00+01:00",
+      "affectedLines": [
+        "X6"
+      ]
+    },
+    {
+      "id": "RT3124187",
+      "title": "Linje 670, 679 och 680, Österskolan läge B är indragen.",
+      "description": "Sök din resa i appen To Go. Orsaken är vägarbete. Gäller från 15 december klockan 04:00 till 19 december klockan 03:59.",
+      "severity": "slight",
+      "creationTime": "2026-12-14T18:04:46.639+01:00",
+      "startTime": "2026-12-15T04:00:00+01:00",
+      "endTime": "2026-12-19T03:59:00+01:00",
+      "affectedLines": [
+        "670",
+        "679",
+        "680"
+      ]
+    },
+    {
+      "id": "RT3124362",
+      "title": "Västtågen linje 71 klockan 08:35 är inställt och ersätts med buss linje 71A från Alingsåsterminalen till Falköping resecentrum.",
+      "description": "Orsaken är fordonsbrist. Du hittar ersättningstrafiken i appen To Go.",
+      "severity": "normal",
+      "creationTime": "2026-12-15T06:37:01.79+01:00",
+      "startTime": "2026-12-14T23:53:00+01:00",
+      "endTime": "2026-12-15T09:13:00+01:00",
+      "affectedLines": []
+    },
+    {
+      "id": "RT3124486",
+      "title": "Linje 3 är indragen och ersätts med buss linje 3E mellan Järnvågen och Godhemsgatan.",
+      "description": "Orsaken är elfel. Du hittar ersättningstrafiken i appen To Go.",
+      "severity": "normal",
+      "creationTime": "2026-12-15T08:01:59.754+01:00",
+      "startTime": "2026-12-15T07:52:00+01:00",
+      "endTime": "2026-12-15T15:00:00+01:00",
+      "affectedLines": [
+        "3"
+      ]
+    },
+    {
+      "id": "RT3124526",
+      "title": "Linje 200 är indragen mellan Östra Rönnåsen och Lilla torget.",
+      "description": "Orsaken är rådande väderlek. Sök din resa i appen To Go.",
+      "severity": "normal",
+      "creationTime": "2026-12-15T07:58:09.241+01:00",
+      "startTime": "2026-12-15T07:58:00+01:00",
+      "endTime": "2026-12-15T12:00:00+01:00",
+      "affectedLines": [
+        "200"
+      ]
+    },
+    {
+      "id": "RT3124471",
+      "title": "Linje 434, Björklövsvägen är indragen i båda riktningar.",
+      "description": "",
+      "severity": "normal",
+      "creationTime": "2026-12-15T07:59:28.924+01:00",
+      "startTime": "2026-12-15T07:45:00+01:00",
+      "endTime": "2026-12-16T03:45:00+01:00",
+      "affectedLines": [
+        "434"
+      ]
+    },
+    {
+      "id": "RT3124491",
+      "title": "Linje 9 och 11 är indragna och ersätts med buss linje 11E mellan Järnvågen och Godhemsgatan.",
+      "description": "Orsaken är elfel. Du hittar ersättningstrafiken i appen To Go.",
+      "severity": "normal",
+      "creationTime": "2026-12-15T08:14:50.101+01:00",
+      "startTime": "2026-12-15T07:53:00+01:00",
+      "endTime": "2026-12-15T15:00:00+01:00",
+      "affectedLines": [
+        "9",
+        "11"
+      ]
+    },
+    {
+      "id": "RT3124603",
+      "title": "Ersättningsbuss linje 3E avgår från Godhemsgatan (E) via Mariaplan (läge D), Ostindiegatan (C), Vagnhallen Majorna (D), Jaegerdorffsplatsen (A), Chapmans Torg (A), Kaptensgatan (A), Stigbergstorget (C) till Järnvågen (A2).",
+      "description": "",
+      "severity": "slight",
+      "creationTime": "2026-12-15T08:17:45.101+01:00",
+      "startTime": "2026-12-15T08:17:00+01:00",
+      "endTime": "2026-12-15T15:00:00+01:00",
+      "affectedLines": [
+        "3",
+        "3E",
+        "9"
+      ]
+    },
+    {
+      "id": "RT3124601",
+      "title": "Ersättningsbuss linje 3E avgår från Järnvågen (läge B) via Stigbergstorget (B), Kaptensgatan (B), Chapmans Torg (B), Jaegerdorffsplatsen (B), Vagnhallen Majorna (E), Ostindiegatan (D), Mariaplan (C) till Godhemsgatan.",
+      "description": "",
+      "severity": "slight",
+      "creationTime": "2026-12-15T08:16:59.08+01:00",
+      "startTime": "2026-12-15T08:16:00+01:00",
+      "endTime": "2026-12-15T15:00:00+01:00",
+      "affectedLines": [
+        "3",
+        "3E",
+        "9"
+      ]
+    },
+    {
+      "id": "RT3124606",
+      "title": "Linje X2, Operan är indragen mot Klareberg.",
+      "description": "Närmaste hållplats är Lilla Bommen. Orsaken är köbildning.",
+      "severity": "normal",
+      "creationTime": "2026-12-15T08:17:59.371+01:00",
+      "startTime": "2026-12-15T08:17:00+01:00",
+      "endTime": "2026-12-15T10:00:00+01:00",
+      "affectedLines": [
+        "X2"
+      ]
+    },
+    {
+      "id": "RT3124608",
+      "title": "Linje 600 klockan 07:48 är försenad från Lidköpings resecentrum mot Skövde.",
+      "description": "Orsaken är rådande väderlek.",
+      "severity": "slight",
+      "creationTime": "2026-12-15T08:18:37.489+01:00",
+      "startTime": "2026-12-15T08:18:00+01:00",
+      "endTime": "2026-12-15T09:10:00+01:00",
+      "affectedLines": []
+    },
+    {
+      "id": "RT3124613",
+      "title": "Linje 204, Dannike skola är indragen.",
+      "description": "Närmaste hållplats är Dannike affär. Orsaken är trafikhinder.",
+      "severity": "normal",
+      "creationTime": "2026-12-15T08:25:04.985+01:00",
+      "startTime": "2026-12-15T08:24:00+01:00",
+      "endTime": "2026-12-15T12:30:00+01:00",
+      "affectedLines": [
+        "204"
+      ]
+    },
+    {
+      "id": "RT3124632",
+      "title": "Västtågen linje 86 klockan 08:21 är inställt från Stenungsunds station till Uddevalla central.",
+      "description": "Information om hur du kan resa istället kommer inom kort. Orsaken är tillbud.",
+      "severity": "normal",
+      "creationTime": "2026-12-15T08:29:03.605+01:00",
+      "startTime": "2026-12-15T08:28:00+01:00",
+      "endTime": "2026-12-15T08:54:00+01:00",
+      "affectedLines": []
+    },
+    {
+      "id": "RT3124635",
+      "title": "Västtågen linje 86 klockan 09:06 är inställt från Uddevalla central till Stenungsunds station.",
+      "description": "Information om hur du kan resa istället kommer inom kort. Orsaken är tillbud.",
+      "severity": "normal",
+      "creationTime": "2026-12-15T08:30:24.601+01:00",
+      "startTime": "2026-12-15T08:30:00+01:00",
+      "endTime": "2026-12-15T09:38:00+01:00",
+      "affectedLines": []
+    },
+    {
+      "id": "RT3124640",
+      "title": "Västtågen linje 86 klockan 08:29 är inställt från Svenshögens station till Stenungsunds station.",
+      "description": "Ansök om förseningsersättning på vasttrafik.se då alternativ ersättningstrafik inte är möjlig. Orsaken är tillbud.",
+      "severity": "normal",
+      "creationTime": "2026-12-15T08:35:31.774+01:00",
+      "startTime": "2026-12-15T08:35:00+01:00",
+      "endTime": "2026-12-15T08:38:00+01:00",
       "affectedLines": []
     }
   ],
   "situationsStatus": "ok",
   "stats": {
     "departuresTotal": 60,
-    "onTime": 46,
-    "late": 14,
-    "cancelled": 0,
-    "onTimePct": 76.7
+    "onTime": 21,
+    "late": 37,
+    "cancelled": 2,
+    "onTimePct": 35
   }
 }
