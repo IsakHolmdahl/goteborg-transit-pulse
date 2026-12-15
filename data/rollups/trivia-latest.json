@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T16:52:50.248Z",
+  "generatedAt": "2026-12-15T19:52:56.208Z",
   "mostPunctualLine": {
-    "line": "6",
+    "line": "1",
     "samples": 50,
-    "onTime": 28,
-    "totalDelayMin": 128,
-    "onTimePct": 56,
-    "avgDelayMin": 2.56
+    "onTime": 44,
+    "totalDelayMin": 48,
+    "onTimePct": 88,
+    "avgDelayMin": 0.96
   },
   "longestSingleDelay": {
     "delayMin": 75,
@@ -19,5 +19,5 @@
     "name": "Brunnsparken, Göteborg",
     "count": 20
   },
-  "cancelledToday": 0
+  "cancelledToday": 2
 }
