@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T06:50:58.029Z",
+  "generatedAt": "2026-12-24T08:18:50.388Z",
   "mostPunctualLine": {
     "line": "61",
-    "samples": 121,
-    "onTime": 109,
-    "totalDelayMin": 95,
-    "onTimePct": 90.1,
-    "avgDelayMin": 0.79
+    "samples": 128,
+    "onTime": 116,
+    "totalDelayMin": 96,
+    "onTimePct": 90.6,
+    "avgDelayMin": 0.75
   },
   "longestSingleDelay": {
     "delayMin": 75,
@@ -16,8 +16,8 @@
     "ts": "2026-05-17T17:19:00.0000000+02:00"
   },
   "busiestStop": {
-    "name": "Korsvägen, Göteborg",
-    "count": 1
+    "name": "Brunnsparken, Göteborg",
+    "count": 20
   },
   "cancelledToday": 0
 }
